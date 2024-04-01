@@ -1,10 +1,10 @@
-CommuniCraft API Documentation
+# CommuniCraft API Documentation
 Welcome to the official documentation for the CommuniCraft API. This comprehensive guide provides detailed information on how to interact with the various endpoints of the CommuniCraft API, enabling users to efficiently manage and engage with a wide range of crafting-related activities, including managing craft interests, skills, materials, tools, and projects.
 
-Base URL
+## Base URL
 The base URL for all API requests is http://localhost:8082. This is the root URL that you will use to access the CommuniCraft API. All endpoints documented here should be appended to this base URL to form the complete URL for each request.
 
-CommuniCraft API Endpoints
+## CommuniCraft API Endpoints
 1. Register
 Method: POST
 Endpoint: /api/v1/auth/register
